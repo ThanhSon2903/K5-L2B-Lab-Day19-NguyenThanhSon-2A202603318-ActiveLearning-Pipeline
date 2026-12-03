@@ -1,0 +1,73 @@
+{
+  "classes": {
+    "car": {
+      "gt": 83,
+      "tp": 68,
+      "fp": 6,
+      "fn": 15,
+      "ap50": 0.8678720639811867,
+      "precision": 0.918918918918919,
+      "recall": 0.8192771084337349,
+      "f1": 0.8662420382165605
+    },
+    "truck": {
+      "gt": 7,
+      "tp": 2,
+      "fp": 10,
+      "fn": 5,
+      "ap50": 0.3440905542544887,
+      "precision": 0.16666666666666666,
+      "recall": 0.2857142857142857,
+      "f1": 0.21052631578947367
+    },
+    "pedestrian": {
+      "gt": 11,
+      "tp": 5,
+      "fp": 4,
+      "fn": 6,
+      "ap50": 0.5485783082484732,
+      "precision": 0.5555555555555556,
+      "recall": 0.45454545454545453,
+      "f1": 0.5
+    }
+  },
+  "map50": 0.5868469754947162,
+  "precision": 0.7894736842105263,
+  "recall": 0.7425742574257426,
+  "f1": 0.7653061224489796,
+  "test_sha256": "d993a8005afcda50702143eb2a6edf95fed37158cfec0c6ca8982c88b8520cbc",
+  "test_images": 30,
+  "train_images": 20,
+  "images_per_round": {
+    "round0": 20
+  },
+  "weights": "yolo26n.pt",
+  "config": {
+    "epochs": 50,
+    "imgsz": 640,
+    "batch": 8,
+    "freeze": 23,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "lrf": 0.1,
+    "warmup_epochs": 2,
+    "nbs": 8,
+    "mosaic": 0.5,
+    "close_mosaic": 10,
+    "scale": 0.3,
+    "fliplr": 0.5,
+    "seed": 19,
+    "deterministic": true,
+    "workers": 2,
+    "val": false,
+    "plots": false
+  },
+  "model_sha256": "6d3af9e4843934caa9735dbdd32ab1afaa481deb071aac2dd4cbcea7a6cebf1d",
+  "train_labels_sha256": {
+    "round0": "fea59c572bc8fa05de26ccba0d08344dba761f20e7da87befb38c6f081fc1630"
+  },
+  "versions": {
+    "ultralytics": "8.4.215",
+    "torch": "2.14.1+cu130"
+  }
+}
